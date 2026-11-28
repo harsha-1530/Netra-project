@@ -1,0 +1,90 @@
+style.css
+
+*{
+    box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: #08111f;
+color: #edf4ff;
+font-family: Arial, Helvetica, sans-serif;
+min-height: 100vh;
+}
+button{
+    background: #287ee8;
+    border: 0;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover{
+    background: rgb(55, 253, 55);
+}
+.topbar{
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background:#111f34 ;
+    border-bottom: 1px solid #2a3d59;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.brand-logo{
+    background: #287ee8;
+    border-radius:10px ;
+    padding: 12px 16px;
+    font-size: 23px;
+    font-weight: bold;
+}
+.brand h1{
+    color: #54a5ff;
+    letter-spacing: 3px;
+}
+.brand p{
+    color: #91a8c5;
+    font-size: 10px;
+}
+nav{
+    display: flex;
+    gap: 22px;
+}
+nav a{
+    color: burlywood;
+    font-size: 13px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: rgb(241, 135, 5);
+}
+.header-right{
+    display: flex;
+    align-items:center ;
+    gap: 7px;
+    color: brown;
+    font-size: 11px;
+}
+.online-dot{
+    width: 10px;
+    height: 10px;
+    background: rgb(128, 83, 0);
+    border-radius: 50%;
+}
+#clock{
+    color:white;
+    margin-left: 10px;
+font-family: monospace;
+}
+.kpi-card, .panel {
+    background: #142
+}
